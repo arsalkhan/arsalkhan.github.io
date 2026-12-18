@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A coach that reads my day before it talks · Arsal Khan</title>
-<meta name="description" content="SHELF OS is a coaching app built on Toggl Track, Todoist and Google Calendar. It turns yesterday’s tracked time into today’s plan, with the AI proposing and the person deciding.">
+<title>20,000 hours in Toggl, and the coach I built on them · Arsal Khan</title>
+<meta name="description" content="A product design case study from three years of tracking a whole life in Toggl Track, and SHELF OS, the coaching app built on that data.">
 <link rel="canonical" href="https://arsalkhan.github.io/work/shelf-os.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="A coach that reads my day before it talks · Arsal Khan">
-<meta property="og:description" content="SHELF OS is a coaching app built on Toggl Track, Todoist and Google Calendar. It turns yesterday’s tracked time into today’s plan, with the AI proposing and the person deciding.">
+<meta property="og:title" content="20,000 hours in Toggl, and the coach I built on them · Arsal Khan">
+<meta property="og:description" content="A product design case study from three years of tracking a whole life in Toggl Track, and SHELF OS, the coaching app built on that data.">
 <meta property="og:url" content="https://arsalkhan.github.io/work/shelf-os.html">
 <meta property="og:image" content="https://arsalkhan.github.io/assets/img/covers/fernway.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -32,87 +32,180 @@
   </div>
 </header>
 
-<main id="main">
+<main id="main" class="toggl">
   <section class="cs-hero">
     <div class="wrap">
       <a class="back" href="../#work"><span aria-hidden="true">←</span> All work</a><br>
-      <span class="eyebrow">SHELF OS · Case study</span>
-      <h1>A coach that reads my day before it talks</h1>
-      <p class="lede">SHELF OS is a mobile-first coaching app I’m designing and building on top of Toggl Track, Todoist and Google Calendar. Each morning it turns what I tracked yesterday into a short, confirmed plan, and all day it sets that plan against what really happened.</p>
-      <p class="notice">In progress, and I’m its only user, which is how I learn what it should and shouldn’t do. Screens on this page use sample entries, not my own data.</p>
-      <dl class="meta"><div><dt>Role</dt><dd>Product design, front end and AI</dd></div><div><dt>Platform</dt><dd>Mobile-first web app</dd></div><div><dt>Type</dt><dd>Personal product</dd></div><div><dt>Status</dt><dd>In progress, one user</dd></div></dl>
+      <span class="eyebrow">Toggl Track · SHELF OS · Case study</span>
+      <h1>I logged 96% of last year in Toggl</h1>
+      <p class="lede">Over more than three years I’ve tracked my whole life in Toggl, not only work: swimming, meals, sleep and everything between. Tracking a life rather than a work week shows exactly where a time tracker earns trust, and where it loses it. It’s also why I’m building SHELF OS.</p>
+      <div class="figs">
+        <div><b>20,000h</b><span>logged all time</span></div>
+        <div><b>8,416h</b><span>logged last year</span></div>
+        <div class="hot"><b>96%</b><span>of the year’s 8,760 hours</span></div>
+        <div><b>0h</b><span>billable, ever</span></div>
+      </div>
+      <div class="year" role="img" aria-label="Last year’s 8,760 hours as one bar, split by life area"><div style="width:40.14%;background:#9b0ea6" title="Relationship: 3,516h">Relationship<br>3,516h</div><div style="width:14.01%;background:#2ea81a" title="Health: 1,227h">Health<br>1,227h</div><div style="width:11.34%;background:#d92b2b" title="Finance: 993h">Finance<br>993h</div><div style="width:10.97%;background:#c9a811" title="Personal: 961h">Personal<br>961h</div><div style="width:9.60%;background:#1a83d9" title="Spiritual: 841h">Spiritual<br>841h</div><div style="width:8.30%;background:#8a8794" title="Without project: 727h"></div><div style="width:1.72%;background:#c4bdc9" title="Everything else: 151h"></div><div class="gap" style="width:3.92%" title="Not logged: 343h"></div></div>
+      <div class="ykey"><span><i style="background:#8a8794"></i>Without project 727h</span><span><i style="background:#c4bdc9"></i>Everything else 151h</span><span><i class="gapdot"></i>Not logged 343h</span></div>
     </div>
   </section>
 
-  <section class="section alt" aria-label="Summary">
-    <div class="wrap summary">
-      <div><h2>The problem</h2><p>I’ve logged more than 20,000 hours in Toggl over three years. My tracker knows what I did, my task list knows what I planned, and my calendar knows what I promised. None of them tells me what to do about the gap, and an AI chat that can’t see that record gives advice that could fit anyone.</p></div>
-      <div><h2>What I designed</h2><ul><li>An overnight step that freezes yesterday’s real record and prepares a morning brief.</li><li>A ten-stage guided session in place of an open chat box.</li><li>A daily workbook with an if-then backup for every task.</li><li>A calendar that puts planned and actual time side by side.</li><li>Guardrails so the AI proposes and I decide.</li></ul></div>
-      <div><h2>How I’d measure it</h2><ul><li>Commitments done out of those confirmed each morning</li><li>The gap between planned and actual hours, day by day</li><li>Time left without a life area</li><li>How often I accept or turn down what the AI proposes</li></ul><p style="margin-top:14px"><b>Left out on purpose:</b> an open chat box, any write to my tasks or memory without my yes, and editing past days.</p></div>
-    </div>
-  </section>
+  <nav class="jump" aria-label="Sections"><div class="wrap">
+    <a href="#data">The data</a><a href="#surprise">What surprised me</a><a href="#problems">Three problems</a><a href="#directions">Directions</a><a href="#shelf">SHELF OS</a><a href="#screens">Screens</a><a href="#guardrails">Guardrails</a>
+  </div></nav>
 
-  <section class="section">
+  <section class="section alt" id="data">
     <div class="wrap">
-      <div class="section-head"><h2>One loop a day</h2><p>The app runs on a daily rhythm, so the AI always starts from a fixed record instead of a blank page.</p></div>
-      <div class="loop3">
-        <div><span class="eyebrow">Midnight</span><h3>It gets the evidence ready</h3><p>It closes the day and freezes what actually happened, from Toggl, Todoist and the calendar, into a record that can’t change. Ten small specialist agents then prepare a morning brief.</p></div>
-        <div><span class="eyebrow">Morning</span><h3>A guided session, not a blank chat</h3><p>Ten short stages go from a check-in, through a review of yesterday and a few coaching questions, to two to five tasks I confirm.</p></div>
-        <div><span class="eyebrow">All day</span><h3>Plan, track, compare</h3><p>A Toggl timer sits on every screen, a workbook holds each task’s plan, and the calendar sets what I planned against what I did.</p></div>
+      <div class="section-head"><h2>My time shifted toward the people and habits I chose to track</h2><p>Each row compares last year with my all-time total. Areas are the projects I set up in Toggl.</p></div>
+      <div class="cmp"><div class="row"><div class="nm"><span class="dot" style="background:#9b0ea6"></span>Relationship<small>3,516h last year · 7,545h all time</small></div>
+          <div class="bars"><div class="bar"><s style="width:92.9%;background:#9b0ea6"></s>41.8% last year</div><div class="bar at"><s style="width:83.8%;background:#9b0ea6"></s>37.7% all time</div></div></div><div class="row"><div class="nm"><span class="dot" style="background:#2ea81a"></span>Health<small>1,227h last year · 2,998h all time</small></div>
+          <div class="bars"><div class="bar"><s style="width:32.4%;background:#2ea81a"></s>14.6% last year</div><div class="bar at"><s style="width:33.3%;background:#2ea81a"></s>15.0% all time</div></div></div><div class="row"><div class="nm"><span class="dot" style="background:#d92b2b"></span>Finance<small>993h last year · 1,886h all time</small></div>
+          <div class="bars"><div class="bar"><s style="width:26.2%;background:#d92b2b"></s>11.8% last year</div><div class="bar at"><s style="width:20.9%;background:#d92b2b"></s>9.4% all time</div></div></div><div class="row"><div class="nm"><span class="dot" style="background:#c9a811"></span>Personal<small>961h last year · 2,372h all time</small></div>
+          <div class="bars"><div class="bar"><s style="width:25.3%;background:#c9a811"></s>11.4% last year</div><div class="bar at"><s style="width:26.4%;background:#c9a811"></s>11.9% all time</div></div></div><div class="row"><div class="nm"><span class="dot" style="background:#1a83d9"></span>Spiritual<small>841h last year · 1,241h all time</small></div>
+          <div class="bars"><div class="bar"><s style="width:22.2%;background:#1a83d9"></s>10.0% last year</div><div class="bar at"><s style="width:13.8%;background:#1a83d9"></s>6.2% all time</div></div></div><div class="row"><div class="nm"><span class="dot" style="background:#8a8794"></span>Without project<small>727h last year · 2,772h all time</small></div>
+          <div class="bars"><div class="bar"><s style="width:19.1%;background:#8a8794"></s>8.6% last year</div><div class="bar at"><s style="width:30.9%;background:#8a8794"></s>13.9% all time</div></div></div><div class="row"><div class="nm"><span class="dot" style="background:#c4bdc9"></span>Everything else<small>151h last year · 1,185h all time</small></div>
+          <div class="bars"><div class="bar"><s style="width:3.8%;background:#c4bdc9"></s>1.7% last year</div><div class="bar at"><s style="width:13.3%;background:#c4bdc9"></s>6.0% all time</div></div></div></div>
+      <p class="fine">Untagged time fell from 13.9% all time to 8.6% last year, the biggest change in how I track.</p>
+    </div>
+  </section>
+
+  <section class="section" id="surprise">
+    <div class="wrap">
+      <h2 class="h2">What surprised me</h2>
+      <blockquote class="said"><p>My time was all there. My goals weren’t.</p>
+        <p>The things I planned showed up on my timeline, and I logged 1,886 hours under Finance alone, yet I didn’t reach the finance goals I’d set for those years. Tracking told me where my time went, not whether it was moving me anywhere.</p>
+        <p>That’s what started SHELF OS: an agent on top of my tracking that keeps me accountable to my goals, not just to the clock.</p></blockquote>
+    </div>
+  </section>
+
+  <section class="section alt" id="problems">
+    <div class="wrap">
+      <div class="section-head"><h2>Three problems my own reports expose</h2></div>
+      <div class="probs">
+        <div><b class="big">32h 15m</b><h3>My average day is longer than a day</h3><p>That’s the average daily hours Toggl shows for my last year. Life tracking means long timers that run across days and alongside each other, and a model built around work sessions inside one day can’t add that up. The headline number on my report is one no day can hold.</p></div>
+        <div><b class="big">2,772h</b><h3>A lot of my life has no label</h3><p>That’s 13.9% of everything I’ve ever logged, under “Without project”. Last year all 727 untagged hours sat on a single line of the report. The tracker kept counting, but it never asked me what that time was.</p></div>
+        <div><b class="big">5 of 9</b><h3>The report is built for invoices</h3><p>Five of the nine columns in my summary table are about money or billing, and every one reads zero, under an “Invoice this report” button. For someone tracking a life rather than clients, the report leads with the wrong question.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="directions">
+    <div class="wrap">
+      <div class="section-head"><h2>Directions I’d explore</h2><p>Rough concepts to start a conversation, not finished designs. The first two use sample entries; the third uses my real numbers.</p></div>
+      <div class="dir split">
+        <div><h3>Foreground and background time</h3><p>Let a long-running entry sit in a background lane, like a relationship, a trip or a health routine, while short focused entries run on top. Daily totals then split cleanly: what I did, inside 24 hours, and what was going on around it.</p></div>
+        <div class="mock"><div class="mock-hd">Tuesday <span>sample day</span></div>
+          <div class="ruler"><span>00</span><span>06</span><span>12</span><span>18</span></div>
+          <div class="lane"><em>Foreground</em><div class="track"><b style="left:0%;width:29%;background:#2ea81a">Sleep</b><b style="left:33%;width:6%;background:#2ea81a">Swim</b><b style="left:40%;width:30%;background:#5a5a5a">Work</b><b style="left:72%;width:5%;background:#c9a811">Dinner</b></div></div>
+          <div class="lane"><em>Background</em><div class="track"><b style="left:0%;width:100%;background:#9b0ea6">Relationship, running since Sunday</b></div></div>
+          <div class="cs-gap"><span><b>16h 50m</b> foreground</span><span><b>24h</b> background</span><span class="dim">Day total stays honest</span></div>
+        </div>
+      </div>
+      <div class="dir split">
+        <div><h3>Sort untagged time with AI, from my own history</h3><p>Instead of leaving time unlabeled, offer a short end-of-day sort. Suggestions come from how I’ve labeled similar entries before, and one tap confirms. A timer running far longer than my usual pattern gets a gentle check, before it becomes a month.</p></div>
+        <div class="mock"><div class="mock-hd">3 entries need a project <span>sample entries</span></div>
+          <div class="warn">A timer has been running for 41 hours. Still on it?</div>
+          <div class="ent"><span>No description</span><span class="t">07:10 to 07:55</span><div class="chips"><span class="chip on">Health · swim</span><span class="chip">Personal</span></div></div>
+          <div class="ent"><span>“call”</span><span class="t">21:30 to 22:40</span><div class="chips"><span class="chip on">Relationship</span><span class="chip">Profession</span></div></div>
+          <div class="ent"><span>No description</span><span class="t">13:00 to 13:35</span><div class="chips"><span class="chip on">Personal · lunch</span><span class="chip">Health</span></div></div>
+        </div>
+      </div>
+      <div class="dir split">
+        <div><h3>A life report that leads with change</h3><p>When nothing is billable, swap money columns for the question I actually ask: where did my time move? Share and change against a past period put my own history at the center, so I can plan from it.</p></div>
+        <div class="mock"><div class="mock-hd">Last year vs all time <span>my real data</span></div>
+          <table class="life"><thead><tr><th>Area</th><th>Logged</th><th>Share</th><th>Change</th></tr></thead><tbody><tr><td><span class="dot" style="background:#9b0ea6"></span>Relationship</td><td>3,516h</td><td>41.8%</td><td class="up">+4.1</td></tr><tr><td><span class="dot" style="background:#2ea81a"></span>Health</td><td>1,227h</td><td>14.6%</td><td class="dn">-0.4</td></tr><tr><td><span class="dot" style="background:#d92b2b"></span>Finance</td><td>993h</td><td>11.8%</td><td class="up">+2.4</td></tr><tr><td><span class="dot" style="background:#c9a811"></span>Personal</td><td>961h</td><td>11.4%</td><td class="dn">-0.5</td></tr><tr><td><span class="dot" style="background:#1a83d9"></span>Spiritual</td><td>841h</td><td>10.0%</td><td class="up">+3.8</td></tr><tr><td><span class="dot" style="background:#8a8794"></span>Without project</td><td>727h</td><td>8.6%</td><td class="dn">-5.3</td></tr><tr><td><span class="dot" style="background:#c4bdc9"></span>Everything else</td><td>151h</td><td>1.7%</td><td class="dn">-4.3</td></tr></tbody></table>
+          <p class="fine" style="margin:4px 0 0">Change is in percentage points of share.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="shelf">
+    <div class="wrap">
+      <span class="eyebrow">SHELF OS · In progress</span>
+      <h2 class="h2">Holding me to my goals, not just the clock</h2>
+      <p class="lede2">A coaching app I’m designing and building on top of Toggl Track. Every morning it reads what I actually did yesterday and turns it into a short, honest plan for today.</p>
+      <dl class="meta"><div><dt>Role</dt><dd>Product design and front end, solo</dd></div><div><dt>Connects to</dt><dd>Toggl Track, Todoist, Google Calendar</dd></div><div><dt>Built with</dt><dd>React, Firebase, serverless functions, Gemini</dd></div><div><dt>Status</dt><dd>In progress, one user: me</dd></div></dl>
+      <div class="split" style="align-items:start;margin-top:36px">
+        <div><h3 class="h3">The problem</h3><p>Years of tracking showed me where every hour went, and still I missed goals I’d spent hundreds of hours on. A tracker answers “where did my time go?” The question I needed answered was “is my time moving me toward what I want?” SHELF OS is my attempt at a product that asks it every day.</p></div>
+        <div><h3 class="h3">Three design principles</h3>
+          <ul class="plist"><li><b>Evidence before interpretation.</b> The coach starts from what Toggl and the calendar recorded, then asks what it means. It doesn’t open with advice.</li>
+          <li><b>One question at a time.</b> Each screen asks a single question, and the next one follows from the answer. No blank chat box, no wall of prompts.</li>
+          <li><b>The AI proposes, I decide.</b> Nothing it remembers, changes or forecasts goes through without my review, and every change can be undone.</li></ul></div>
+      </div>
+      <div class="loop3" style="margin-top:40px">
+        <div><span class="eyebrow">Midnight</span><h3>It gets the evidence ready</h3><p>It closes the day and freezes what actually happened, from Toggl, Todoist and the calendar, into a record that can’t change. Ten small specialist agents then prepare the morning session.</p></div>
+        <div><span class="eyebrow">Morning</span><h3>A guided session, not a blank chat</h3><p>Ten short steps, about 10 to 15 minutes, go from a check-in through yesterday’s review and a few coaching questions to 2 to 5 confirmed tasks.</p></div>
+        <div><span class="eyebrow">All day</span><h3>Plan, track, compare</h3><p>A Toggl timer sits on every screen. A daily workbook holds each task’s plan with an if-then backup, and the calendar sets what I planned against what I did.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="screens">
+    <div class="wrap">
+      <div class="section-head"><h2>A morning session, screen by screen</h2><p>Real screens from my local build, taken on 18 December 2026.</p></div>
+
+      <div class="step">
+        <div class="txt"><b class="n">1</b><h3>It starts from evidence, not a blank page</h3><p>By the time I open it, the coach has already read yesterday’s record. The progress bar shows the whole session up front, so I know it’s ten short steps, not an open-ended chat.</p></div>
+        <figure class="shot"><img src="../assets/img/shelf-os/01-welcome.webp" width="1200" height="984" loading="lazy" decoding="async" alt="SHELF OS welcome screen: I reviewed the latest available evidence and prepared today’s coaching session. Begin Session button."></figure>
+      </div>
+      <div class="step flip">
+        <div class="txt"><b class="n">2</b><h3>Clear the room first</h3><p>One open question gets whatever is on my mind out before any planning starts. I can type or speak, and the coach keeps the answer as context for the rest of the session.</p></div>
+        <figure class="shot"><img src="../assets/img/shelf-os/02-clear-room.webp" width="1200" height="984" loading="lazy" decoding="async" alt="Step 2 of 10, Clear the room: What is occupying your thoughts today? A large answer box with a Speak button."></figure>
+      </div>
+      <div class="step">
+        <div class="txt"><b class="n">3</b><h3>Yesterday: the gap between plan and reality</h3><p>The review is labelled “Evidence before interpretation”. It asks about the one thing my tracking never could: what caused the gap between what I planned and what actually happened.</p></div>
+        <figure class="shot"><img src="../assets/img/shelf-os/03-yesterday.webp" width="1200" height="912" loading="lazy" decoding="async" alt="Step 3 of 10, Yesterday review: What most influenced the gap between what you planned yesterday and what actually happened?"></figure>
+      </div>
+      <div class="step flip">
+        <div class="txt"><b class="n">4</b><h3>Deep coaching, one question at a time</h3><p>Up to seven questions, each built on my previous answer. In this session they went from the decision I was avoiding, to the feeling just before I postpone, the evidence for and against my story, what’s outside my control, what a good first 30 minutes looks like, and finally: what am I protecting by keeping things as they are?</p></div>
+        <figure class="shot"><img src="../assets/img/shelf-os/04-coaching.webp" width="1200" height="912" loading="lazy" decoding="async" alt="Step 4 of 10, Deep coaching: What emotion appears immediately before you postpone the work that matters most?"></figure>
+      </div>
+      <div class="step">
+        <div class="txt"><b class="n">5</b><h3>From answers to one theme for the day</h3><p>The coach condenses the conversation into a theme I can hold on to, here “Protect the work that matters before reactive work begins”, and says why today’s choice matters for the long run.</p></div>
+        <figure class="shot"><img src="../assets/img/shelf-os/05-themes.webp" width="1200" height="912" loading="lazy" decoding="async" alt="Step 5 of 10, Coach reflection, Today’s themes: Protect the work that matters before reactive work begins."></figure>
+      </div>
+      <div class="step flip">
+        <div class="txt"><b class="n">6</b><h3>Commitments go straight into Todoist</h3><p>The plan ends as a few concrete tasks, each with a start time, a length, a S.H.E.L.F. life area and a priority. One tap syncs them to Todoist and builds the day’s workbook, so the plan lives where I already work.</p></div>
+        <figure class="shot"><img src="../assets/img/shelf-os/06-commitments.webp" width="1200" height="843" loading="lazy" decoding="async" alt="Step 9 of 10, Commitments to Todoist: a focused outreach block at 9:00 AM for 60 minutes, area Finance, priority Urgent."></figure>
+      </div>
+      <div class="step">
+        <div class="txt"><b class="n">7</b><h3>Trajectory, not productivity</h3><p>Progress measures direction toward my goals over a month, a quarter, a year or ten. Where there isn’t enough data yet, the screen says so and waits, instead of inventing a trend.</p></div>
+        <figure class="shot"><img src="../assets/img/shelf-os/07-progress.webp" width="1200" height="984" loading="lazy" decoding="async" alt="Progress screen: a year timeline with empty states reading Awaiting next orchestration, Evidence accumulating and Building review history."></figure>
       </div>
     </div>
   </section>
 
   <section class="section alt">
-    <div class="wrap split">
-      <div><h2>Ten short stages instead of an empty text box</h2><p>An open chat puts the hardest question first: what should I talk about? The session answers that before I arrive. Each stage does one job, and the last one turns the conversation into a plan.</p></div>
-      <ol class="stages"><li><b>Welcome</b><span>Opens on the brief prepared overnight, not a blank chat.</span></li><li><b>Mind</b><span>A quick voice check-in to clear my head.</span></li><li><b>Review</b><span>Opening questions, each one tied to a real entry from yesterday.</span></li><li><b>Coaching</b><span>Six to eight short coaching turns that adapt to my answers.</span></li><li><b>Reflection</b><span>What I take from it, in my own words.</span></li><li><b>Goal</b><span>Line today up with this week’s focus goal.</span></li><li><b>Strategy</b><span>How today moves that goal.</span></li><li><b>Backlog</b><span>Triage what I keep postponing or that is overdue.</span></li><li><b>Tasks</b><span>Two to five commitments I confirm. It reschedules before it creates.</span></li><li><b>Workbook</b><span>Turns the session into a plan I can edit all day.</span></li></ol>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap split">
-      <div><h2>Planned against actual, on one screen</h2><p>The calendar puts the plan from Google Calendar and Todoist next to the real day from Toggl. The gap shows up while there’s still time to act on it, not in a report a week later.</p></div>
-      <div class="mock">
+    <div class="wrap">
+      <div class="dir split">
+        <div><h3>Planned against actual, on one screen</h3><p>The calendar puts the plan from Google Calendar and Todoist next to the real day from Toggl. The gap shows up while there’s still time to act on it, not in a report a week later.</p></div>
+        <div class="mock">
           <div class="mock-hd">Thursday <span>sample day</span></div>
           <div class="ruler"><span>08</span><span>12</span><span>16</span><span>20</span></div>
-          <div class="lane"><em>Planned</em><div class="track"><b style="left:2%;width:9%;background:#4caf50">Swim</b><b style="left:15%;width:34%;background:#e0554f">Design review</b><b style="left:53%;width:14%;background:#b15cc0">Family</b><b style="left:71%;width:12%;background:#d4b33a">Reading</b></div></div>
-          <div class="lane"><em>Actual</em><div class="track"><b style="left:2%;width:9%;background:#4caf50">Swim</b><b style="left:15%;width:46%;background:#e0554f">Design review</b><b style="left:63%;width:14%;background:#b15cc0">Family</b></div></div>
+          <div class="lane"><em>Planned</em><div class="track"><b style="left:2%;width:9%;background:#2ea81a">Swim</b><b style="left:15%;width:34%;background:#d92b2b">Design review</b><b style="left:53%;width:14%;background:#9b0ea6">Family</b><b style="left:71%;width:12%;background:#c9a811">Reading</b></div></div>
+          <div class="lane"><em>Actual</em><div class="track"><b style="left:2%;width:9%;background:#2ea81a">Swim</b><b style="left:15%;width:46%;background:#d92b2b">Design review</b><b style="left:63%;width:14%;background:#9b0ea6">Family</b></div></div>
           <div class="cs-gap"><span><b>+1h 30m</b> on work</span><span><b>0h</b> reading</span><span class="dim">Spotted before the evening review</span></div>
         </div>
-    </div>
-  </section>
-
-  <section class="section alt">
-    <div class="wrap split">
-      <div><h2>Five life areas for every entry</h2><p>Every task and every Toggl entry lands in one of five S.H.E.L.F. areas, so the balance of a day is visible at a glance. Finance is the default, so nothing is left without a label. Untagged time was the biggest gap in my own tracking.</p></div>
-      <div class="mock shelf"><div><i style="background:#4f8fd6">S</i><span><strong>Spiritual</strong> reflection, meditation</span></div><div><i style="background:#4caf50">H</i><span><strong>Health</strong> exercise, sleep, energy</span></div><div><i style="background:#d4b33a">E</i><span><strong>Entertainment</strong> books, hobbies, recharge</span></div><div><i style="background:#b15cc0">L</i><span><strong>Love</strong> family, friends</span></div><div><i style="background:#e0554f">F</i><span><strong>Finance</strong> career, clients, income</span><em>default</em></div></div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap split">
-      <div><h2>A plan that expects things to go wrong</h2><p>The session ends in a workbook I can edit all day. Every commitment gets an implementation intention: when and where I’ll do it, the obstacle I expect, and what I’ll do if it shows up. In the evening, three short reflection prompts close the day.</p></div>
-      <div class="mock">
-        <div class="mock-hd">Daily workbook <span>sample entry</span></div>
-        <div class="wb"><span class="tag">F</span><div><b>Finish the case study draft</b><dl><div><dt>When</dt><dd>10:00, after the swim</dd></div><div><dt>Where</dt><dd>Desk, phone in the other room</dd></div><div><dt>Obstacle</dt><dd>A client message pulls me into email</dd></div><div><dt>If-then</dt><dd>If a message comes in, I note it and reply at 12:00</dd></div></dl></div></div>
-        <label class="wb-check"><span class="box" aria-hidden="true"></span> Done</label>
+      </div>
+      <div class="dir split">
+        <div><h3>Five life areas for every entry</h3><p>Every task and every Toggl entry lands in one of five S.H.E.L.F. areas, so the balance of a day is visible at a glance. Finance is the default, so nothing is left without a label. It’s my answer to the 2,772 hours I logged without a project.</p></div>
+        <div class="mock shelf"><div><i style="background:#1a83d9">S</i><span><strong>Spiritual</strong> reflection, meditation</span></div><div><i style="background:#2ea81a">H</i><span><strong>Health</strong> exercise, sleep, energy</span></div><div><i style="background:#c9a811">E</i><span><strong>Entertainment</strong> books, hobbies, recharge</span></div><div><i style="background:#9b0ea6">L</i><span><strong>Love</strong> family, friends</span></div><div><i style="background:#d92b2b">F</i><span><strong>Finance</strong> career, clients, income</span><em>default</em></div></div>
+      </div>
+      <div class="dir split">
+        <div><h3>Choosing the week’s focus with a fixed score</h3><p>Each Monday a fixed 0 to 100 score picks one goal to anchor the week. The rules are plain arithmetic, so I can see why a goal won, and I can always override it.</p></div>
+        <div class="mock"><div class="mock-hd">Weekly focus score <span>points available</span></div><div class="sbar"><span>Deadline urgency</span><s style="width:100%"></s><b>30</b></div><div class="sbar"><span>No progress lately</span><s style="width:83%"></s><b>25</b></div><div class="sbar"><span>Strategic importance</span><s style="width:67%"></s><b>20</b></div><div class="sbar"><span>Blocks other goals</span><s style="width:50%"></s><b>15</b></div><div class="sbar"><span>No linked task recently</span><s style="width:23%"></s><b>7</b></div><div class="sbar"><span>No time tracked in its area</span><s style="width:10%"></s><b>3</b></div></div>
       </div>
     </div>
   </section>
 
-  <section class="section alt">
-    <div class="wrap split">
-      <div><h2>Choosing the week’s focus with a fixed score</h2><p>Each Monday a fixed 0 to 100 score picks one goal to anchor the week. The rules are plain arithmetic, so I can see why a goal won, and I can always override it.</p></div>
-      <div class="mock"><div class="mock-hd">Weekly focus score <span>points available</span></div><div class="sbar"><span>Deadline urgency</span><s style="width:100%"></s><b>30</b></div><div class="sbar"><span>No progress lately</span><s style="width:83%"></s><b>25</b></div><div class="sbar"><span>Strategic importance</span><s style="width:67%"></s><b>20</b></div><div class="sbar"><span>Blocks other goals</span><s style="width:50%"></s><b>15</b></div><div class="sbar"><span>No linked task recently</span><s style="width:23%"></s><b>7</b></div><div class="sbar"><span>No time tracked in its area</span><s style="width:10%"></s><b>3</b></div></div>
-    </div>
-  </section>
-
-  <section class="section">
+  <section class="section" id="guardrails">
     <div class="wrap">
-      <div class="section-head"><h2>The AI proposes, I decide</h2><p>The design rule behind every screen: a record I can trust, even with AI in the loop.</p></div>
+      <div class="section-head"><h2>Guardrails that keep the record trustworthy</h2><p>A record people can trust, even with AI in the loop.</p></div>
       <div class="guard"><div><h3>Approval before memory</h3><p>Anything the AI wants to remember about me waits as pending until I accept it.</p></div><div><h3>Questions must cite evidence</h3><p>A coaching question that doesn’t point to a real entry from the day’s record is rejected before I see it.</p></div><div><h3>Undo for every change</h3><p>Task changes are logged and can be undone in one tap. Shared projects are off limits.</p></div><div><h3>Forecasts wait for evidence</h3><p>A goal’s finish date appears only after 14 active days and two observations. Until then it says it doesn’t know yet.</p></div><div><h3>Yesterday stays true</h3><p>Each day locks at midnight, so neither I nor the AI can rewrite it.</p></div><div><h3>A hard budget</h3><p>AI use is capped at 15 calls a day, and repeat answers come from a cache.</p></div></div>
-      <p class="fine">Built with React, Vite, Tailwind, Firebase and serverless functions, with Gemini for the coaching turns. All 15 unit tests pass.</p>
+      <h2 class="h2" style="margin-top:64px">What using it taught me, and what’s next</h2>
+      <div class="guard"><div><h3>Thin evidence makes generic questions</h3><p>On days with little tracked data, like the day these screens were taken, the questions get general. Next: say plainly what’s missing and ask for it, rather than coach around it.</p></div><div><h3>Plans must match their goal</h3><p>Once, a generated plan named one goal but listed steps for another. Next: check every step against the goal it claims to serve before I see it.</p></div><div><h3>Toggl comes first</h3><p>Everything depends on the Toggl connection, yet it’s set up in Settings. Next: connect it in the first session, before anything else.</p></div></div>
+      <p class="fine">Figures come from my own Toggl Summary reports, all time and last year, as of 16 December 2026. Percentages are Toggl’s, rounded; “everything else” groups the smaller projects. Screens are from a local build in December 2026, with setup notices cropped and my personal goals left out. The planned-against-actual day uses sample entries. All 15 unit tests pass.</p>
     </div>
   </section>
 
